@@ -1,26 +1,26 @@
 module github.com/AlexGalhardo/vukem-marketplace-reactjs
 
-go 1.27.3
+go 1.27.4
 
 require (
 	connectrpc.com/connect v1.21.1
 	connectrpc.com/grpchealth v1.5.0
-	github.com/AlexGalhardo/vukem v0.39.0
-	github.com/AlexGalhardo/vukem/contrib/graphql v0.4.1
-	github.com/AlexGalhardo/vukem/contrib/grpc v0.4.1
-	github.com/AlexGalhardo/vukem/contrib/imaging v0.1.1
-	github.com/AlexGalhardo/vukem/contrib/stripe v0.4.1
-	github.com/AlexGalhardo/vukem/drivers/mongo v0.2.2
-	github.com/AlexGalhardo/vukem/drivers/otel v0.4.1
-	github.com/AlexGalhardo/vukem/drivers/postgres v0.5.1
-	github.com/AlexGalhardo/vukem/drivers/redis v0.4.1
-	github.com/AlexGalhardo/vukem/drivers/s3 v0.4.2
-	github.com/AlexGalhardo/vukem/drivers/websocket v0.1.2
-	github.com/coder/websocket v1.8.15
+	github.com/AlexGalhardo/vukem v0.49.0
+	github.com/AlexGalhardo/vukem/contrib/graphql v0.5.2
+	github.com/AlexGalhardo/vukem/contrib/grpc v0.4.6
+	github.com/AlexGalhardo/vukem/contrib/imaging v0.2.1
+	github.com/AlexGalhardo/vukem/contrib/stripe v0.5.4
+	github.com/AlexGalhardo/vukem/drivers/mongo v0.2.6
+	github.com/AlexGalhardo/vukem/drivers/otel v0.4.6
+	github.com/AlexGalhardo/vukem/drivers/postgres v0.7.2
+	github.com/AlexGalhardo/vukem/drivers/redis v0.7.1
+	github.com/AlexGalhardo/vukem/drivers/s3 v0.4.4
+	github.com/AlexGalhardo/vukem/drivers/websocket v0.1.7
+	github.com/coder/websocket v1.8.16
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
-	go.mongodb.org/mongo-driver/v2 v2.9.2
-	go.opentelemetry.io/proto/otlp v1.11.0
+	go.mongodb.org/mongo-driver/v2 v2.11.0
+	go.opentelemetry.io/proto/otlp v1.12.0
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -31,18 +31,17 @@ require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0 // indirect
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/pgx/v5 v5.11.0 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
-	github.com/klauspost/compress v1.20.2 // indirect
+	github.com/klauspost/compress v1.20.3 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/ncruces/go-strftime v1.1.0 // indirect
 	github.com/redis/go-redis/v9 v9.23.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
-	github.com/xdg-go/scram v1.2.0 // indirect
+	github.com/xdg-go/scram v1.4.0 // indirect
 	github.com/xdg-go/stringprep v1.0.4 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
@@ -56,19 +55,19 @@ require (
 	go.opentelemetry.io/otel/sdk/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/image v0.47.0 // indirect
-	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/telemetry v0.0.0-20261010193011-f71dc92da45e // indirect
-	golang.org/x/text v0.43.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
-	golang.org/x/vuln v1.9.0 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20260928230214-8a89bd6388cc // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261012220534-4341edf3f941 // indirect
-	google.golang.org/grpc v1.83.2 // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/telemetry v0.0.0-20261209163622-71384a4e5764 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
+	golang.org/x/vuln v1.11.0 // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
+	google.golang.org/grpc v1.85.0 // indirect
 	modernc.org/libc v1.79.0 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
